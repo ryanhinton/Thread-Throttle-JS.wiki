@@ -70,4 +70,4 @@ Keywords
 
 Javascript Thread Throttle JS Asynchronous Async Delay Workers Limiter Limit Funnel
 
-By Ryan Hinton © Copyright 2016
+By Ryan Hinton © Copyright 2021
